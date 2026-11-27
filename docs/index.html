@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biscuit Brawl: Pixel Hockey with Brawls</title>
+<meta name="description" content="Pixel-art arcade hockey for iPhone and iPad. Twelve made-up towns, fights, bench-clearing brawls, mascot fights and a season that ends with the Golden Glazinator. $0.99, no ads, no in-app purchases, plays offline.">
+<meta name="theme-color" content="#070b17">
+<!-- TODO(owner): if the site moves to a custom domain, change https://autom8ion.github.io/biscuit-brawl-site/ below. -->
+<link rel="canonical" href="https://autom8ion.github.io/biscuit-brawl-site/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Biscuit Brawl">
+<meta property="og:title" content="Biscuit Brawl: Pixel Hockey with Brawls">
+<meta property="og:description" content="Drop the gloves. Pixel-art arcade hockey with fights, slapshots, mascots, a full season and playoffs for the Golden Glazinator. $0.99, no ads, plays offline.">
+<meta property="og:url" content="https://autom8ion.github.io/biscuit-brawl-site/">
+<meta property="og:image" content="https://autom8ion.github.io/biscuit-brawl-site/site/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Biscuit Brawl title over a pixel-art hockey rink where both benches have cleared for a brawl">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Biscuit Brawl: Pixel Hockey with Brawls">
+<meta name="twitter:description" content="Drop the gloves. Pixel-art arcade hockey for iPhone and iPad. $0.99, no ads, plays offline.">
+<meta name="twitter:image" content="https://autom8ion.github.io/biscuit-brawl-site/site/og.png">
+<meta name="twitter:image:alt" content="The Biscuit Brawl title over a pixel-art hockey rink where both benches have cleared for a brawl">
+<meta name="apple-itunes-app" content="app-id=6840051845">
+<link rel="icon" type="image/png" sizes="32x32" href="site/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="site/icon-192.png">
+<link rel="apple-touch-icon" href="site/icon-180.png">
+<link rel="preload" href="site/fonts/Jersey10-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="site/icon-180.png" alt="" width="32" height="32">Biscuit Brawl</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#teams">The towns</a>
+      <a href="#features">Features</a>
+      <a href="#how">How to play</a>
+      <a href="#screens">Screenshots</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn-small" href="https://apps.apple.com/app/id6840051845">Get it</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="hero-top">
+      <p class="callout">Tonight: Timberjaw at Gravelpit</p>
+      <h1 class="title" id="hero-title"><span>Biscuit</span> <span class="gold">Brawl</span></h1>
+      <p class="tagline">Pixel hockey with brawls.</p>
+    </div>
+    <figure class="hero-video">
+      <div class="jumbo">
+        <video controls autoplay muted loop playsinline preload="metadata" poster="site/video/poster.webp" width="1920" height="886"
+          aria-label="Biscuit Brawl trailer: goals, fights, a bench-clearing brawl, mascot fights, a blizzard game and the Golden Glazinator">
+          <source src="site/video/trailer.mp4" type="video/mp4">
+        </video>
+      </div>
+      <figcaption>27-second trailer. Turn the sound on for the arena organ.</figcaption>
+    </figure>
+    <div class="hero-bottom">
+      <p class="lead">Fast arcade hockey with real hockey brains: four lines, penalties and power plays, overtime and
+        shootouts. Then somebody finishes a check a little late, the gloves come off, and both benches empty.</p>
+      <div class="cta-row" id="get">
+        <a class="badge-link" href="https://apps.apple.com/app/id6840051845"><img src="site/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a>
+        <p class="price"><b>$0.99</b> iPhone · iPad</p>
+      </div>
+      <ul class="chips" aria-label="The deal">
+        <li>One price</li><li>No ads</li><li>No in-app purchases</li><li>Plays offline</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<div class="boards" aria-hidden="true"></div>
+
+<section class="stats light" aria-label="Biscuit Brawl in numbers">
+  <div class="wrap">
+    <ul>
+      <li><b>12</b><span>made-up towns</span></li>
+      <li><b>8</b><span>teams in the playoffs</span></li>
+      <li><b>5</b><span>difficulty levels</span></li>
+      <li><b>0</b><span>ads, ever</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="teams" id="teams" aria-labelledby="teams-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">The league</span>
+      <h2 class="display" id="teams-title">Twelve made-up towns</h2>
+      <p>Every club has a goofy roster, a costumed mascot dancing on the boards, a signature team super, and a home
+        crowd that throws its own town's junk on the ice. Pucks bounce off it. Skaters trip on it.</p>
+    </div>
+    <ul class="league">
+      <li class="team" style="--main:#6b3f22;--alt:#f2a531;--trim:#2b1709">
+        <div class="band"><span class="crest" aria-hidden="true">GRV</span><div><span class="town">Gravelpit</span><h3>Grizzlies</h3></div></div>
+        <div class="info">
+          <dl><dt>Mascot:</dt> <dd>Boulder the Bear</dd><dt>Crowd throws:</dt> <dd>Salmon</dd></dl>
+          <p class="super"><b>Bear Hug</b> A body check that sends a shockwave through everyone nearby.</p>
+          <p class="quip">“Hibernate all summer, hit everything that moves all winter.”</p>
+        </div>
+      </li>
+      <li class="team" style="--main:#127a7a;--alt:#ff8a6b;--trim:#0b3a3d">
+        <div class="band"><span class="crest" aria-hidden="true">SLK</span><div><span class="town">Saltlick</span><h3>Sea Cows</h3></div></div>
+        <div class="info">
+          <dl><dt>Mascot:</dt> <dd>Moo-Rine</dd><dt>Crowd throws:</dt> <dd>Rubber ducks</dd></dl>
+          <p class="super"><b>Belly Bounce</b> Become a bowling ball for three seconds. Anyone you touch goes flying.</p>
+          <p class="quip">“Slow, round and impossible to move off the puck.”</p>
+        </div>
+      </li>
+      <li class="team" style="--main:#eaf4ff;--alt:#3fa7ff;--trim:#10285a;--fg:#070b17">
+        <div class="band"><span class="crest" aria-hidden="true">YTI</span><div><span class="town">Frost Hollow</span><h3>Yetis</h3></div></div>
+        <div class="info">
+          <dl><dt>Mascot:</dt> <dd>Snowbert</dd><dt>Crowd throws:</dt> <dd>Snowballs</dd></dl>
+          <p class="super"><b>Big Freeze</b> Your next shot turns the goalie into a popsicle for a second.</p>
+          <p class="quip">“Nobody has seen them practice. Some say they live in the resurfacer shed.”</p>
+        </div>
+      </li>
+      <li class="team" style="--main:#2f8f2a;--alt:#f4e04d;--trim:#123d10">
+        <div class="band"><span class="crest" aria-hidden="true">BOG</span><div><span class="town">Bogwater</span><h3>Bullfrogs</h3></div></div>
+        <div class="info">
+          <dl><dt>Mascot:</dt> <dd>Ribby</dd><dt>Crowd throws:</dt> <dd>Rubber frogs</dd></dl>
+          <p class="super"><b>Leap Frog</b> Hop clean over the defence with the puck still on your stick.</p>
+          <p class="quip">“They croak the anthem. Every single night.”</p>
+        </div>
+      </li>
+      <li class="team" style="--main:#2e5a1c;--alt:#b5e550;--trim:#f4ecd0">
+        <div class="band"><span class="crest" aria-hidden="true">PKL</span><div><span class="town">Port Pickleton</span><h3>Picklers</h3></div></div>
+        <div class="info">
+          <dl><dt>Mascot:</dt> <dd>Mister Brine</dd><dt>Crowd throws:</dt> <dd>Pickles</dd></dl>
+          <p class="super"><b>Brine Curve</b> A shot that bends around the goalie like a sour slider.</p>
+          <p class="quip">“Big dill energy. Shoots from everywhere.”</p>
+        </div>
+      </li>
+      <li class="team" style="--main:#5a2ca0;--alt:#ffd23f;--trim:#1c0b3a">
+        <div class="band"><span class="crest" aria-hidden="true">MET</span><div><span class="town">Neon Gulch</span><h3>Meteors</h3></div></div>
+        <div class="info">
+          <dl><dt>Mascot:</dt> <dd>Zorp</dd><dt>Crowd throws:</dt> <dd>Glow sticks</dd></dl>
+          <p class="super"><b>Comet Tail</b> Hyper speed with a burning trail. Turbo is free while it lasts.</p>
+          <p class="quip">“Fastest skaters in the league. Their goalie mostly waves.”</p>
+        </div>
+      </li>
+      <li class="team" style="--main:#e86fa8;--alt:#bfa6e8;--trim:#4a3550;--fg:#070b17">
+        <div class="band"><span class="crest" aria-hidden="true">GRN</span><div><span class="town">Knittington</span><h3>Grannies</h3></div></div>
+        <div class="info">
+          <dl><dt>Mascot:</dt> <dd>Kitty Knits</dd><dt>Crowd throws:</dt> <dd>Balls of yarn</dd></dl>
+          <p class="super"><b>Knitting Needle</b> A pass threaded through everyone, finished by an automatic one-timer.</p>
+          <p class="quip">“Average age 78. Will absolutely hit you with a purse.”</p>
+        </div>
+      </li>
+      <li class="team" style="--main:#e2702a;--alt:#1a1a1a;--trim:#f3d9a4;--fg:#070b17;--crest-fg:#f3d9a4">
+        <div class="band"><span class="crest" aria-hidden="true">SCP</span><div><span class="town">Cactus Junction</span><h3>Scorpions</h3></div></div>
+        <div class="info">
+          <dl><dt>Mascot:</dt> <dd>Pinchy</dd><dt>Crowd throws:</dt> <dd>Cacti (carefully)</dd></dl>
+          <p class="super"><b>Stinger</b> A poke check that stings every opponent around you.</p>
+          <p class="quip">“The only desert hockey club. Their rink melts by April.”</p>
+        </div>
+      </li>
+      <li class="team" style="--main:#b3202a;--alt:#151515;--trim:#f0e2c0;--crest-fg:#f0e2c0">
+        <div class="band"><span class="crest" aria-hidden="true">TMB</span><div><span class="town">Timberjaw</span><h3>Lumberjacks</h3></div></div>
+        <div class="info">
+          <dl><dt>Mascot:</dt> <dd>Chip the Beaver</dd><dt>Crowd throws:</dt> <dd>Pinecones</dd></dl>
+          <p class="super"><b>Timber!</b> Your next check fells a man like an old pine. He takes others down with him.</p>
+          <p class="quip">“Flannel jerseys. Sap on the sticks. Yell TIMBER after every hit.”</p>
+        </div>
+      </li>
+      <li class="team" style="--main:#1d1d24;--alt:#ff4d1a;--trim:#ffb000">
+        <div class="band"><span class="crest" aria-hidden="true">MAG</span><div><span class="town">Volcano Ridge</span><h3>Magma</h3></div></div>
+        <div class="info">
+          <dl><dt>Mascot:</dt> <dd>Lava Larry</dd><dt>Crowd throws:</dt> <dd>Hot dogs</dd></dl>
+          <p class="super"><b>Eruption Shot</b> A flaming slapper so hot the goalie gets knocked into the net.</p>
+          <p class="quip">“The only rink built on an active volcano. Ice time is short.”</p>
+        </div>
+      </li>
+      <li class="team" style="--main:#1b2f5e;--alt:#d9a14a;--trim:#f7f2e8">
+        <div class="band"><span class="crest" aria-hidden="true">WAL</span><div><span class="town">Waffle Harbor</span><h3>Walruses</h3></div></div>
+        <div class="info">
+          <dl><dt>Mascot:</dt> <dd>Sir Syrup</dd><dt>Crowd throws:</dt> <dd>Waffles</dd></dl>
+          <p class="super"><b>Tusk Tug</b> Hook the puck off any opponent in a big radius around you.</p>
+          <p class="quip">“Breakfast for dinner. Syrup on the stick tape.”</p>
+        </div>
+      </li>
+      <li class="team" style="--main:#ff7a00;--alt:#2a2d33;--trim:#ffe14d;--fg:#070b17;--crest-fg:#ffe14d">
+        <div class="band"><span class="crest" aria-hidden="true">SNO</span><div><span class="town">Lower Snorington</span><h3>Snowplows</h3></div></div>
+        <div class="info">
+          <dl><dt>Mascot:</dt> <dd>Dozy the Snowman</dd><dt>Crowd throws:</dt> <dd>Pillows</dd></dl>
+          <p class="super"><b>Plow Through</b> Clear a road to the net. Defenders get shoved into the snowbank.</p>
+          <p class="quip">“Sleepiest town in the league. Wakes up at 7:05pm sharp.”</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="features light" id="features" aria-labelledby="features-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Full contact</span>
+      <h2 class="display" id="features-title">Everything's in the box</h2>
+      <p>One price gets you all of it. Nothing is locked behind a shop, because there isn't one.</p>
+    </div>
+
+    <article class="feature">
+      <div>
+        <h3 class="display">Drop the gloves</h3>
+        <p>Big hits build heat. When it boils over, it's two players at centre ice and everyone else in a circle.</p>
+        <ul>
+          <li>Jabs, haymakers and uppercuts that sneak under a block</li>
+          <li>Block, counter, and pull the jersey over his head</li>
+          <li>Every enforcer has a signature special for when his rage bar fills: Bear Paw Barrage, Purse Swing, Venom Jab, Snow Shovel…</li>
+          <li>Goalies can call each other out, too</li>
+        </ul>
+      </div>
+      <figure class="feature-art frame"><img class="px" src="site/shots/fight.webp" alt="A fight at centre ice: Edna Elbows of the Knittington Grannies lands a PURSE SWING on Doug Dunleavy of the Saltlick Sea Cows" width="2000" height="726" loading="lazy" style="--x:60%"><span class="tag">Gloves off</span></figure>
+    </article>
+
+    <article class="feature flip">
+      <div>
+        <h3 class="display">Clear the benches</h3>
+        <p>Mid-fight, press the star and everybody pairs off. The goalies skate out and square up at centre ice.
+          Whoever wins the brawl gets the momentum and a power play.</p>
+        <ul>
+          <li>Checks, hip checks and board crunches</li>
+          <li>Check a referee and he goes down. Penalties go uncalled, unless the other ref saw it</li>
+          <li>Chirp the other bench as you skate past. Push it too far and somebody comes after you</li>
+        </ul>
+      </div>
+      <figure class="feature-art frame"><img class="px" src="site/shots/brawl.webp" alt="A bench-clearing brawl between the Timberjaw Lumberjacks and the Gravelpit Grizzlies, with GOALIE FIGHT! in gold and referees in the middle" width="2000" height="726" loading="lazy" style="--x:45%"><span class="tag">Benches empty</span></figure>
+    </article>
+
+    <article class="feature">
+      <div>
+        <h3 class="display">Even the mascots fight</h3>
+        <p>Every team has a costumed mascot who dances on the boards and storms the ice after home goals. Sometimes
+          two of them meet, and then it's a mascot fight, with hops, jumps, launches, board bounces and a special
+          move each.</p>
+        <ul>
+          <li>Lava Larry's Lava Lamp Headbutt, Zorp's Tractor Beam Body Slam and ten more</li>
+          <li>Mascot chants from the crowd</li>
+        </ul>
+      </div>
+      <figure class="feature-art frame"><img class="px" src="site/shots/mascot.webp" alt="MASCOT FIGHT: Lava Larry, a lava blob, faces Zorp, a green alien, at centre ice" width="2000" height="726" loading="lazy"><span class="tag">Lava vs. alien</span></figure>
+    </article>
+
+    <article class="feature flip">
+      <div>
+        <h3 class="display">Snipe top shelf</h3>
+        <p>Hold shoot to wind up and a target appears on the net. Aim for the far post, top shelf, low, or the
+          five-hole when the goalie goes down.</p>
+        <ul>
+          <li>Wind-up slapshots that snap sticks, one-timers and saucer passes</li>
+          <li>Toe drags, spin-o-ramas, the Michigan and breakaway dangles</li>
+          <li>Tip-ins, penalty shots, pulled goalies and hat-trick hat showers</li>
+          <li>Instant replays of every goal, and three stars of the game</li>
+        </ul>
+      </div>
+      <figure class="feature-art frame"><img class="px" src="site/shots/goal.webp" alt="GOAL! in big orange letters over the rink, scored by #75 Butch Slapnicki, while Boulder the Bear cheers on the scoreboard" width="2000" height="726" loading="lazy" style="--x:40%"><span class="tag">Top shelf</span></figure>
+    </article>
+
+    <article class="feature">
+      <div>
+        <h3 class="display">Win the Golden Glazinator</h3>
+        <p>Play an 11, 22 or 44-game season, chase the standings and the league leaders, then survive an 8-team
+          playoff bracket for the Golden Glazinator.</p>
+        <ul>
+          <li>Best-of-1, 3, 5 or 7 series, handshake lines and playoff beards</li>
+          <li>A trade deadline, and an entry draft that carries into next season</li>
+          <li>Win it all for a dogpile, fireworks and a team photo with the trophy</li>
+        </ul>
+      </div>
+      <figure class="feature-art frame"><img class="px" src="site/shots/champion.webp" alt="CHAMPIONS! The Gravelpit Grizzlies win the Golden Glazinator, a gold pixel trophy, in a shower of confetti" width="2000" height="726" loading="lazy"><span class="tag">Season mode</span></figure>
+    </article>
+
+    <article class="feature flip">
+      <div>
+        <h3 class="display">Shatter the glass</h3>
+        <p>Board crunches rattle the glass, and sometimes it gives. That's not the only thing that ends up on the
+          ice:</p>
+        <ul>
+          <li>Home crowds throw salmon, rubber ducks, pickles, waffles and more. Pucks bounce off it</li>
+          <li>The ice wears down every period and the puck takes bad hops until it's resurfaced</li>
+          <li>Drive the ice resurfacer yourself at intermission, and scoop up the junk</li>
+          <li>Stick-snapping slapshots and an arena organ playing original songs</li>
+        </ul>
+      </div>
+      <figure class="feature-art frame"><img class="px" src="site/shots/glass.webp" alt="THE GLASS SHATTERED! above the boards after a big hit, with the crowd behind and a penalty banner" width="2000" height="726" loading="lazy" style="--x:62%"><span class="tag">Crunch!</span></figure>
+    </article>
+
+    <article class="feature">
+      <div>
+        <h3 class="display">Hockey in a blizzard</h3>
+        <p>Take it outside. Outdoor pond games in the snow, and blizzard games where you can barely see the far
+          blue line.</p>
+        <ul>
+          <li>Rivalry games and grudges that carry over</li>
+          <li>3-on-3 overtime, shootouts where you control your goalie too, and full playoff overtime</li>
+          <li>Play goalie yourself, if you dare</li>
+        </ul>
+      </div>
+      <figure class="feature-art frame"><img class="px" src="site/shots/classic.webp" alt="Snow falls on an outdoor game between Lower Snorington and Frost Hollow, with skaters crowding the crease" width="2000" height="726" loading="lazy" style="--x:58%"><span class="tag">Snow day</span></figure>
+    </article>
+
+    <article class="feature flip">
+      <div>
+        <h3 class="display">Old-time hockey</h3>
+        <p>No helmets, maskless goalies, wooden sticks and sepia film. The refs let boarding and charging go.
+          Back then, they called it hockey.</p>
+      </div>
+      <figure class="feature-art frame"><img class="px" src="site/shots/oldfight.webp" alt="A sepia old-time fight: DOWN GOES KNUCKLESON! as Axel Chopperson of the Lumberjacks floors Lars Knuckleson" width="2000" height="726" loading="lazy" style="--x:60%"><span class="tag">Sepia mode</span></figure>
+    </article>
+
+    <article class="feature">
+      <div>
+        <h3 class="display">Play your way</h3>
+        <p>Touch controls built for phones, with a floating stick, tap-to-pass and swipe-to-shoot, adjustable size and
+          a left-handed mode. Or pick up a controller: MFi, Xbox and PlayStation controllers all work.</p>
+        <ul>
+          <li>Five difficulty levels, from Beer League to Hall of Fame</li>
+          <li>Periods from 2 to 20 minutes, optional offside, line changes your way</li>
+          <li>Create your own player</li>
+        </ul>
+        <ul class="langs" aria-label="Languages">
+          <li>English</li><li>Français (Canada)</li><li>Français (France)</li><li>Deutsch</li><li>Svenska</li>
+          <li>Suomi</li><li>Norsk</li><li>Dansk</li><li>Čeština</li><li>Slovenčina</li>
+        </ul>
+      </div>
+      <div class="feature-art">
+        <ul class="tickets">
+          <li style="--tint:var(--gold)">$0.99, once</li>
+          <li style="--tint:#ffffff">No ads</li>
+          <li style="--tint:#9fd6ff">No in-app purchases</li>
+          <li style="--tint:#b5e550">No accounts</li>
+          <li style="--tint:#ff8a6b">Plays offline</li>
+          <li style="--tint:#d9c8ff">10 languages</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="how" id="how" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">How to play</span>
+      <h2 class="display" id="how-title">Easy to pick up. Hard to put down.</h2>
+      <p>Left thumb skates, right thumb plays the puck. Controllers and keyboards work too.</p>
+    </div>
+    <ol class="steps">
+      <li><span class="btn-glyph stick" aria-hidden="true"></span>
+        <div><h3>Skate</h3><p>Put your left thumb down anywhere and push. Flick the stick for a burst of speed.</p></div></li>
+      <li><span class="btn-glyph" aria-hidden="true">A</span>
+        <div><h3>Pass</h3><p>Tap A to pass, hold it for a saucer pass, or just tap a teammate on the ice.</p></div></li>
+      <li><span class="btn-glyph" aria-hidden="true">B</span>
+        <div><h3>Shoot</h3><p>Tap B for a wrist shot. Hold it to wind up a slapshot and aim it. Without the puck, B is a body check.</p></div></li>
+      <li><span class="btn-glyph star" aria-hidden="true">★</span>
+        <div><h3>Go super</h3><p>When the star lights up, fire your team's super. Mid-fight, it clears the benches.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="screens light" id="screens" aria-labelledby="screens-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">On the ice</span>
+      <h2 class="display" id="screens-title">Screenshots</h2>
+    </div>
+    <ul class="shots">
+      <li><figure class="shot"><img src="site/screens/01.webp" alt="Clear the benches: a full bench-clearing brawl with a goalie fight" width="1400" height="644" loading="lazy"></figure></li>
+      <li><figure class="shot"><img src="site/screens/02.webp" alt="Snipe top shelf: a goal celebration in front of a packed crowd" width="1400" height="644" loading="lazy"></figure></li>
+      <li><figure class="shot"><img src="site/screens/03.webp" alt="Drop the gloves: a one-on-one fight with a purse swing special" width="1400" height="644" loading="lazy"></figure></li>
+      <li><figure class="shot"><img src="site/screens/04.webp" alt="Even the mascots fight: Lava Larry against Zorp" width="1400" height="644" loading="lazy"></figure></li>
+      <li><figure class="shot"><img src="site/screens/05.webp" alt="Win the Golden Glazinator: the championship celebration" width="1400" height="644" loading="lazy"></figure></li>
+      <li><figure class="shot"><img src="site/screens/06.webp" alt="Shatter the glass: the glass breaks after a board crunch" width="1400" height="644" loading="lazy"></figure></li>
+      <li><figure class="shot"><img src="site/screens/07.webp" alt="Hockey in a blizzard: an outdoor game in falling snow" width="1400" height="644" loading="lazy"></figure></li>
+      <li><figure class="shot"><img src="site/screens/08.webp" alt="Old-time hockey: a sepia fight with no helmets" width="1400" height="644" loading="lazy"></figure></li>
+    </ul>
+    <p class="swipe-hint">Swipe for more →</p>
+  </div>
+</section>
+
+<section class="faq" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Questions</span>
+      <h2 class="display" id="faq-title">Frequently asked</h2>
+    </div>
+    <div class="faq-grid">
+    <div class="faq-list">
+      <details>
+        <summary>How much does it cost?</summary>
+        <div><p>$0.99 on the App Store (or the equivalent in your country), once. There are no ads, no in-app
+          purchases and no subscriptions.</p></div>
+      </details>
+      <details>
+        <summary>Which devices does it run on?</summary>
+        <div><p>iPhone and iPad. One purchase covers both.</p></div>
+      </details>
+      <details>
+        <summary>Do I need a game controller?</summary>
+        <div><p>No. The touch controls cover everything, and there's a left-handed layout. If you'd like one, MFi,
+          Xbox and PlayStation controllers work: pair it in iOS Settings › Bluetooth and it's ready in the game.</p></div>
+      </details>
+      <details>
+        <summary>Is there a season mode?</summary>
+        <div><p>Yes. Pick a team and play 11, 22 or 44 games, then an 8-team playoff for the Golden Glazinator.
+          Exhibition games are one tap away.</p></div>
+      </details>
+      <details>
+        <summary>How hard is it?</summary>
+        <div><p>Your call. There are five difficulty levels: Beer League, Rookie, Pro, All-Star and Hall of Fame.</p></div>
+      </details>
+      <details>
+        <summary>Which languages does it speak?</summary>
+        <div><p>Ten: English, French (Canada), French (France), German, Swedish, Finnish, Norwegian, Danish, Czech and
+          Slovak. It follows your device's language, and you can change it in the game's Settings.</p></div>
+      </details>
+      <details>
+        <summary>Does it work offline?</summary>
+        <div><p>Yes, all of it. There's no account and nothing to sign in to.</p></div>
+      </details>
+      <details>
+        <summary>What about privacy?</summary>
+        <div><p>The game collects no data. No account, no tracking, no analytics and no ads. This website doesn't use
+          cookies or trackers either. Read the <a href="privacy-policy">privacy policy</a>.</p></div>
+      </details>
+      <details>
+        <summary>Something's wrong. Who do I ask?</summary>
+        <div><p>Visit the <a href="support">support page</a> or email
+          <a href="mailto:avzrule@gmail.com">avzrule@gmail.com</a> with your device and what happened.</p></div>
+      </details>
+    </div>
+    <aside class="ask" aria-labelledby="ask-title">
+      <h3 class="display" id="ask-title">Still stuck?</h3>
+      <p>The ref's checking the replay. While he does, we'll answer your question.</p>
+      <a class="btn-small" href="support">Get support</a>
+    </aside>
+    </div>
+  </div>
+</section>
+
+<section class="finale" aria-labelledby="finale-title">
+  <div class="wrap">
+    <span class="kicker">Last call</span>
+    <h2 class="display" id="finale-title">Puck drops tonight</h2>
+    <p class="lead">Twelve towns. One golden trophy. Plenty of salmon. Grab your stick.</p>
+    <div class="cta-row">
+      <a class="badge-link" href="https://apps.apple.com/app/id6840051845"><img src="site/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a>
+    </div>
+  </div>
+  <div class="rink" aria-hidden="true"><span class="puck"></span></div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="support">Support</a>
+      <a href="privacy-policy">Privacy Policy</a>
+      <a href="mailto:avzrule@gmail.com">Contact</a>
+    </nav>
+    <p>© 2026 Kyle Tice. All rights reserved. Biscuit Brawl is a work of fiction; its towns, teams, players and
+      mascots are made up.</p>
+    <p>Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries
+      and regions. App Store is a service mark of Apple Inc.</p>
+  </div>
+</footer>
+<script>
+  // Respect reduced motion: don't autoplay the trailer.
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var v = document.querySelector('.jumbo video'); v.removeAttribute('autoplay'); v.pause();
+  }
+</script>
+</body>
+</html>

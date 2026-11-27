@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}</title>
+<meta name="description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
+<meta name="theme-color" content="#070b17">
+<meta name="apple-itunes-app" content="app-id=6840051845">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ site.baseurl }}/site/favicon-32.png">
+<link rel="apple-touch-icon" href="{{ site.baseurl }}/site/icon-180.png">
+<link rel="stylesheet" href="{{ site.baseurl }}/site/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="{{ site.baseurl }}/"><img src="{{ site.baseurl }}/site/icon-180.png" alt="" width="32" height="32">Biscuit Brawl</a>
+    <nav class="nav" aria-label="Pages">
+      <a href="{{ site.baseurl }}/">Home</a>
+      <a href="{{ site.baseurl }}/support">Support</a>
+      <a href="{{ site.baseurl }}/privacy-policy">Privacy</a>
+    </nav>
+    <a class="btn-small" href="https://apps.apple.com/app/id6840051845">Get it</a>
+  </div>
+</header>
+<main id="main" class="page">
+  <div class="wrap">
+    <article>
+{{ content }}
+    </article>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="{{ site.baseurl }}/">Biscuit Brawl</a>
+      <a href="{{ site.baseurl }}/support">Support</a>
+      <a href="{{ site.baseurl }}/privacy-policy">Privacy Policy</a>
+    </nav>
+    <p>© 2026 Kyle Tice. All rights reserved.</p>
+    <p>Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries
+      and regions. App Store is a service mark of Apple Inc.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,10 @@
+# GitHub Pages (Settings → Pages → Deploy from a branch → main, /docs).
+# index.html is the landing page and is served as-is (it has no front matter).
+# support.md and privacy-policy.md become support.html and privacy-policy.html, also reachable as
+# /support and /privacy-policy. They use _layouts/default.html, which matches the landing page.
+title: Biscuit Brawl
+description: Pixel-art arcade hockey with brawls, for iPhone and iPad.
+lang: en
+
+# The site lives at https://autom8ion.github.io/biscuit-brawl-site/. With a custom domain, set this to "".
+baseurl: /biscuit-brawl-site
